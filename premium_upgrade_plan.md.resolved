@@ -1,0 +1,209 @@
+# 🏆 Premium Upgrade Plan — Sistem Parley
+
+## Status Overview
+
+| # | Fitur | Status | Priority |
+|---|-------|--------|----------|
+| 1 | Weighted Statistics | 🟡 80% ada | ⬆️ Upgrade |
+| 2 | Expected Goals (xG) Analysis | 🔴 Belum | 🔥 High |
+| 3 | AI Confidence Rating System | 🟡 50% ada | 🔥 High |
+| 4 | Probability Color Indicator | 🟡 60% ada | ⬆️ Upgrade |
+| 5 | AI Recommended Picks | 🟡 70% ada | ⬆️ Upgrade |
+| 6 | Auto Safe Parlay Generator | 🟡 50% ada | 🔥 High |
+| 7 | Smart Match Filtering | 🟢 90% ada | ✅ Polish |
+| 8 | Match Risk / Danger Indicator | 🟡 40% ada | 🔥 High |
+| 9 | Goal Trend Analysis | 🔴 Belum | 🔥 High |
+| 10 | AI Match Strength Score | 🔴 Belum | 🔥 High |
+| 11 | Parlay Probability Calculator | 🟢 Ada | ✅ Polish |
+| 12 | Betting Simulation | 🔴 Belum | 🔥 High |
+| 13 | Prediction Accuracy Tracking | 🟡 50% ada | ⬆️ Upgrade |
+| 14 | Smart Parlay Risk Limiter | 🟡 40% ada | ⬆️ Upgrade |
+| 15 | Premium Insights Dashboard | 🔴 Belum | 🔥 High |
+
+---
+
+## Detail Per Fitur
+
+### 1. 📊 Sistem Prediksi Berbasis Weighted Statistics
+**Status:** 80% — Sudah ada 7 faktor (Poisson, ELO, Form, H2H, Home/Away, API, Gemini)
+
+**Upgrade:**
+- Tambah bobot dinamis berdasarkan akurasi historis setiap metode
+- Self-learning weights — kalau Poisson lebih sering benar, bobotnya naik otomatis
+- Tampilkan breakdown bobot di UI detail match
+- Visualisasi radar chart untuk setiap faktor
+
+### 2. ⚽ Expected Goals (xG) Analysis
+**Status:** Belum ada
+
+**Yang dibangun:**
+- Hitung xG dari statistik API (shots on target, possession, dll)
+- xG per tim: rata-rata xG scored & xG conceded
+- xG comparison chart per match
+- Integrasikan ke perhitungan prediksi
+- Badge "xG Advantage" di match card
+
+### 3. 🤖 AI Confidence Rating System
+**Status:** 50% — Ada confidence 1-5 bintang, tapi basic
+
+**Upgrade:**
+- Confidence score 0-100 (bukan cuma 1-5)
+- Breakdown confidence: "80% yakin karena form, H2H, dan xG mendukung"
+- AI reasoning text dari Gemini
+- Confidence trend (naik/turun seiring data masuk)
+- Visual gauge/meter animasi
+
+### 4. 🎨 Probability Color Indicator
+**Status:** 60% — Ada badge warna basic
+
+**Upgrade:**
+- Gradient bar visual untuk setiap probabilitas
+- Color-coded probability: hijau (>60%), kuning (40-60%), merah (<40%)
+- Animated probability bars
+- Hover tooltip dengan penjelasan
+- Probability comparison visual (Home vs Draw vs Away)
+
+### 5. 🎯 AI Recommended Picks
+**Status:** 70% — Ada 3 rekomendasi (Safe, Bold, Goals)
+
+**Upgrade:**
+- 5+ tipe rekomendasi: Safe, Value, Bold, BTTS Special, Over Goals, Under Dogs
+- "Pick of the Day" — 1 prediksi terbaik per hari
+- Reasoning per pick dari Gemini AI
+- Historical performance per tipe rekomendasi
+- Confidence + expected ROI per rekomendasi
+
+### 6. 🛡️ Auto Safe Parlay Generator
+**Status:** 50% — Ada basic safe parlay
+
+**Upgrade:**
+- Generator dengan parameter: target odds, max legs, min probability
+- Multiple parlay suggestions: 2-leg safe, 3-leg medium, 4-leg bold
+- Auto-exclude match yang terlalu risky
+- "Guarantee Rate" — % parlays tipe ini yang historis menang
+- Share parlay link
+
+### 7. 🔍 Smart Match Filtering System
+**Status:** 90% — Sudah ada search, filter liga, confidence, sort
+
+**Polish:**
+- Filter by form (team sedang hot streak)
+- Filter by xG
+- Filter by time (siang/malam)
+- "Hot Matches" — match paling menarik hari ini
+- Saved filters / presets
+
+### 8. ⚠️ Match Risk / Danger Indicator
+**Status:** 40% — Ada basic risk level
+
+**Upgrade:**
+- Risk score 0-100 per match
+- Danger factors: derby, relegation battle, cup match, fixture congestion
+- Visual danger meter (gradient bar)
+- Warning badges: "Derby Match 🔥", "Relegation Battle ⚡", "Cup Match 🏆"
+- Auto-detect unpredictable matches
+
+### 9. 📈 Goal Trend Analysis (Last Matches Goals)
+**Status:** Belum ada
+
+**Yang dibangun:**
+- Mini chart: gol per match (last 5-10 matches)
+- Average goals trend (naik/turun)
+- Clean sheet rate
+- "Goals Machine" / "Defensive Wall" badges
+- Over 2.5 hit rate (dari 10 match terakhir tim)
+- Visual sparkline chart di setiap match card
+
+### 10. 💪 AI Match Strength Score
+**Status:** Belum ada
+
+**Yang dibangun:**
+- Score 0-100 per tim berdasarkan semua faktor
+- Attack score, Defense score, Overall score
+- Comparison bar chart (Tim A vs Tim B)
+- Strength badges: "Elite", "Strong", "Average", "Weak"
+- Form momentum indicator (trending up/down)
+
+### 11. 🧮 Parlay Probability Calculator
+**Status:** Ada — Sudah hitung prob, odds, payout
+
+**Polish:**
+- Interactive stake input (bukan cuma 100rb)
+- Multiple currency
+- Odds format selector (decimal/fractional)
+- Minimum probability warning
+- Probability breakdown per leg visual
+
+### 12. 💰 Betting Simulation (Stake & Potential Win)
+**Status:** Belum ada
+
+**Yang dibangun:**
+- Input nominal taruhan custom
+- Real-time payout calculation
+- Profit/Loss simulator
+- Bankroll management tips
+- ROI tracking per parlay
+- "What If" simulator — ubah 1 pick, lihat dampaknya
+
+### 13. 📊 Prediction Accuracy Tracking
+**Status:** 50% — Ada basic history page
+
+**Upgrade:**
+- Win rate per metode prediksi (Poisson, ELO, Gemini)
+- Win rate per liga, per bet type
+- Accuracy trend chart (minggu ke minggu)
+- Best performing league/market
+- AI performance leaderboard
+- Monthly report card
+
+### 14. 🚧 Smart Parlay Risk Limiter
+**Status:** 40% — Ada basic warning
+
+**Upgrade:**
+- Auto max-legs limiter (set max legs berdasarkan risk profile)
+- Smart suggestion: "Kurangi 1 leg untuk naikkan peluang dari 3% ke 12%"
+- Risk profile selector: Conservative / Balanced / Aggressive
+- Auto-drop pick dengan confidence terendah
+- "Optimize Parlay" button — AI pilihkan kombinasi terbaik
+
+### 15. 🏠 Premium Prediction Insights Dashboard
+**Status:** Belum ada
+
+**Yang dibangun:**
+- Hero section: Today's best pick + stats
+- Live match scores (kalau sedang main)
+- Quick stats: total bets, win rate, ROI
+- Trending picks (paling banyak dipilih)
+- Prediction heatmap (confidence per liga)
+- Daily AI summary dari Gemini
+- Recent results timeline
+- Performance charts (Chart.js/ApexCharts)
+
+---
+
+## Implementation Phases
+
+### Phase 1: Core Engine Upgrade (Prioritas ⚡)
+> Fitur: #2, #3, #9, #10
+
+Upgrade mesin prediksi dengan xG, goal trend, dan match strength score. Ini foundation untuk semua fitur lain.
+
+### Phase 2: UI Premium (Visual 🎨)  
+> Fitur: #4, #8, #15
+
+Dashboard premium, color indicators, dan risk indicators. Bikin UI "WOW" seperti situs premium.
+
+### Phase 3: Smart Tools (Intelligence 🧠)
+> Fitur: #5, #6, #14
+
+AI recommendations yang lebih pintar, safe parlay generator, dan risk limiter.
+
+### Phase 4: User Features (Experience 💎)
+> Fitur: #12, #13, #1, #11
+
+Betting simulation, accuracy tracking, weight visualization, dan probability calculator polish.
+
+### Phase 5: Polish (Final Touch ✨)
+> Fitur: #7
+
+Final polish, performance optimization, mobile responsiveness review.
